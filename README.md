@@ -6,6 +6,8 @@
 
 ## Agent 2
 
+- Tool calling
+
 ## Agent 3
 
 # Projects
